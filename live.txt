@@ -289,5 +289,5 @@ CHC家庭影院,http://115.148.202.227:7088/rtp/239.252.219.84:5140$LR•IPV4『
 CHC家庭影院,http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227477/index.m3u8$LR•IPV4『线路3』
 CHC家庭影院,https://migu.188766.xyz/?migutoken=160eb432da24257640d28b260594a341&id=CHC%E5%AE%B6%E5%BA%AD%E5%BD%B1%E9%99%A2&type=yy$LR•IPV4『线路4』
 CHC家庭影院,https://migu.188766.xyz/?migutoken=978415431e072105ca9b4c331d1e6bab&id=CHC%E5%AE%B6%E5%BA%AD%E5%BD%B1%E9%99%A2&type=yy$LR•IPV4『线路5』
-CHC家庭影院,http://42.237.158.72:9003/hls/61/index.m3u8$LR•IPV4『线路6』
+CHC家庭影院,http://42.227.91.32:9003/hls/61/index.m3u8$LR•IPV4『线路6』
 
